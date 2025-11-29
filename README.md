@@ -64,12 +64,21 @@ rag_project/
    ```
 
 4. **Set up environment variables**:
-   Create a `.env` file in the project root:
+   ```bash
+   # Copy the example file and add your API key
+   cp .env.example .env
+   # Or on Windows:
+   copy .env.example .env
+   ```
+   
+   Then edit `.env` and add your Groq API key:
    ```env
-   GROQ_API_KEY=your_groq_api_key_here
+   GROQ_API_KEY=your_actual_api_key_here
    ```
    
    You can get your Groq API key from [https://console.groq.com](https://console.groq.com)
+   
+   ⚠️ **Important**: Never commit your `.env` file to version control! It contains sensitive API keys.
 
 ## 📖 Usage
 
